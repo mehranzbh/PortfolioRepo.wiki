@@ -1,11 +1,21 @@
-Welcome to the Portfolio wiki!
+Welcome to my Portfolio!
 
-There are two main sampleworks in my protfolio:
+This Page belongs to Mehran Zabihi's portfolio created for Demo purpose only.
 
-1. My JIRA instance (including: JIRA software, Confluence, BitBucket, Advanced Roadmaps, EazyBI):
+There are two sampleworks in my protfolio:
+
+1. My JIRA instance (including: JIRA software, Confluence, BitBucket, Advanced Roadmaps, EazyBI)
+
+I applied the concepts related to the field in a project. to find out about the project, the pdf below is an export of my Confluence instance.
 
 
-2. Canadian Tire Simulation Project:
+2. Canadian Tire Simulation Project.
+
+I explained the project we did in Canadian Tire in a video. The video's link is provided below.(The link is video link in my Google Drive).
+
+[Canadian Tire Store Simulation](https://drive.google.com/file/d/1wVvTzAlNcXyfmBpar2g31lobg_ujGAYo/view?usp=sharing)
+
+I hope these files provide enough information.
 
 
 
