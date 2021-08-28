@@ -6,7 +6,7 @@ There are two work samples in my protfolio:
 
 1. My JIRA instance (including: JIRA software, Confluence, BitBucket, Advanced Roadmaps, EazyBI)
 
-> > I applied the concepts related to the field in a project. To find out about the project, the pdf below is an export of my Confluence instance.
+> > I applied the concepts related to the field in a project. The pdf below is an export of my Confluence instance.
 
 > > [Confluence Export.Smart Spa Project](https://drive.google.com/file/d/1s867Mn6drCdm7AWZOsG5AkhkpjY0ghbg/view?usp=sharing)
 
