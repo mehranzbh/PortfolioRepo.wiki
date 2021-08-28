@@ -13,7 +13,7 @@ I applied the concepts related to the field in a project. To find out about the 
 
 2. Canadian Tire Simulation Project.
 
-I explained the project we did in Canadian Tire in a video. The video's link is provided below
+I explained the project we did in Canadian Tire in a video. The video's link is provided below.
 
 [Canadian Tire Store Simulation](https://drive.google.com/file/d/1wVvTzAlNcXyfmBpar2g31lobg_ujGAYo/view?usp=sharing)
 
