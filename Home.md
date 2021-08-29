@@ -4,7 +4,7 @@ This Page belongs to Mehran Zabihi's portfolio created for Demo purpose only.
 
 There are two work samples in my protfolio:
 
-1. My JIRA instance (including: JIRA software, Confluence, BitBucket, Advanced Roadmaps, EazyBI)
+1. My sample Project (Smart Spa) which is linked to My JIRA instance (including: JIRA software, Confluence, BitBucket, Advanced Roadmaps, EazyBI)
 
 > > I applied the concepts related to the field in a project. The pdf below is an export of project Confluence Space.
 
