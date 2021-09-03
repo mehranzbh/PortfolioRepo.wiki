@@ -1,7 +1,7 @@
 
 Welcome to my Portfolio!
 
-This Page belongs to Mehran Zabihi's portfolio created for Demo purposes only.
+This Page belongs to Mehran Zabihi's portfolio created for demo purposes only.
 
 There are two work samples in my portfolio:
 
