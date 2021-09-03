@@ -14,7 +14,7 @@ I explained the project in Canadian Tire in a video. The video's link is provide
 ### 2. My sample project which is linked to My JIRA instance (including JIRA Software, Confluence, Advanced Roadmaps)
 
 
-I applied the concepts related to the field in the project. A business problem has been defined and the solution with all related documents, Business and data models, SQL codes, etc. has been provided (all the documents, models and codes have been created by myself). After creating user stories, I've imported the user stories to JIRA and connected them to a confluence space. The pdf below is an export of project Confluence Space.
+I applied the concepts related to the field in the project. A business problem has been defined and a solution with all related documents (business and data models, SQL codes, etc.) has been provided (all the documents, models and codes have been created by myself). After creating user stories, I've imported the user stories to JIRA and connected them to a confluence space. The pdf below is an export of project Confluence Space.
 
 [Confluence Export.Smart Spa Project](https://drive.google.com/file/d/1s867Mn6drCdm7AWZOsG5AkhkpjY0ghbg/view?usp=sharing)
 
