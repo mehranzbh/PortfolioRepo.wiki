@@ -18,9 +18,11 @@ I applied the concepts related to the field in the project. A business problem h
 
 [Confluence Export.Smart Spa Project](https://drive.google.com/file/d/1s867Mn6drCdm7AWZOsG5AkhkpjY0ghbg/view?usp=sharing)
 
-In this project, the input is a problem definition and I proposed a solution and related documents.
+In this project, the input is a problem definition and I proposed a solution and related documents, including:
 
-* I created All user stories, based on the problem definition, scope, and dependencies using SMART methodology. The acceptance criteria and mock screens have been provided for a couple of user stories for a better understanding & writing test cases. All the user stories are mapped to their corresponding JIRA issues and dependencies have been mapped on Advanced JIRA Roadmaps.
+* All user stories, based on the problem definition, scope, and dependencies using SMART methodology. 
+
+* The acceptance criteria and mock screens have been provided for a couple of user stories for a better understanding & writing test cases. All the user stories are mapped to their corresponding JIRA issues and dependencies have been mapped on Advanced JIRA Roadmaps.
 
 * I created process model (BPMN), data model (ERD) and UML diagram as well as the SQL code for data structure, identifying object dependecies.
 
