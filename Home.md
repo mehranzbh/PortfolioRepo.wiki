@@ -20,7 +20,7 @@ I applied the concepts related to the field in the project. A business problem h
 
 In this project, the input is a problem definition and I proposed a solution and related documents, including:
 
-* All user stories, based on the problem definition, scope, and dependencies using SMART methodology. Priotiziation techniques are applied and configured in JIRA.
+* All user stories, based on the problem definition, scope, and dependencies using SMART methodology. Priotiziation techniques (MoSCoW) are applied based on the dependencies and main app features and configured in JIRA.
 
 * The acceptance criteria and mock screens have been provided for a couple of user stories for a better understanding & writing test cases. All the user stories are mapped to their corresponding JIRA issues and dependencies have been mapped on Advanced JIRA Roadmaps.
 
