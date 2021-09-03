@@ -12,9 +12,9 @@ There are two work samples in my portfolio:
 
     In this project, the input is a problem definition and I proposed a solution and related documents as a demo of my skills:
 
-    * I created All user stories, based on the problem definition, scope, and dependencies using SMART methodology. The acceptance criteria and mock screens have been provided for a couple of user stories for better understanding & writing test cases. All the user stories are mapped to their corresponding JIRA issues and dependecies has been mapped on advanced JIRA roadmaps.
+    * I created All user stories, based on the problem definition, scope, and dependencies using SMART methodology. The acceptance criteria and mock screens have been provided for a couple of user stories for a better understanding & writing test cases. All the user stories are mapped to their corresponding JIRA issues and dependecies has been mapped on Advanced JIRA Roadmaps.
 
-    * I created process model (BPMN), data model (ERD) and UML diagram and the SQL code for data structure, identifying object dependecies.
+    * I created process model (BPMN), data model (ERD) and UML diagram as well as the SQL code for data structure, identifying object dependecies.
 
     * Mock screens(hand sketches) and digital wireframes (using Figma) has been provided under wireframes section.
 
