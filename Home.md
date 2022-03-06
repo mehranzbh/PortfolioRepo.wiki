@@ -1,9 +1,9 @@
 
 _Welcome to my Portfolio!_
 
-# This Page belongs to **Mehran Zabihi's portfolio** created for demo purposes only.
+This Page belongs to **Mehran Zabihi's portfolio** created for demo purposes only.
 
-## There are two work samples in my portfolio:
+There are two work samples in my portfolio:
 
 ### 1. Canadian Tire simulation project
 
