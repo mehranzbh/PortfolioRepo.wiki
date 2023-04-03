@@ -3,15 +3,20 @@ _Welcome to my Portfolio!_
 
 This Page belongs to **Mehran Zabihi's portfolio** created for demo purposes only.
 
-There are two work samples in my portfolio:
+Some work samples are provided here in my portfolio:
 
-### 1. Canadian Tire simulation project
+### 1. My public GitHub repository 
+
+To demonestrate my Programming skills, you can visit my public repository from below:
+https://github.com/mehranzbh/Portfolio
+
+### 2. Canadian Tire simulation project
 
 I explained the project in Canadian Tire in a video. The video's link is provided below.
 
 [Canadian Tire Store Simulation](https://drive.google.com/file/d/1wVvTzAlNcXyfmBpar2g31lobg_ujGAYo/view?usp=sharing)
 
-### 2. My sample project which is linked to My JIRA instance (including JIRA Software, Confluence, Advanced Roadmaps)
+### 3. My sample project which is linked to My JIRA instance (including JIRA Software, Confluence, Advanced Roadmaps)
 
 
 I applied the concepts related to the field in the project. A business problem has been defined and a solution with all related documents (business and data models, SQL codes, etc.) has been provided (all the documents, models and codes have been created by myself). After creating user stories, I've imported the user stories to JIRA and connected them to a confluence space. The pdf below is an export of project Confluence Space.
