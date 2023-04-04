@@ -3,7 +3,7 @@ _Welcome to my Portfolio!_
 
 This Page belongs to **Mehran Zabihi's portfolio** created for demo purposes only.
 
-Some work samples are provided here in my portfolio:
+Some work samples are provided here:
 
 ### 1. My public GitHub repository 
 
