@@ -5,7 +5,7 @@ This Page belongs to **Mehran Zabihi's portfolio** created for demo purposes onl
 
 Some work samples are provided here:
 
-### 1. My public GitHub repository 
+### My public GitHub repository 
 
 To demonestrate my DevOps and programming skills, you can visit my public repository from below:
 https://github.com/mehranzbh/Portfolio
