@@ -7,7 +7,7 @@ Some work samples are provided here:
 
 ### 1. My public GitHub repository 
 
-To demonestrate my Programming skills, you can visit my public repository from below:
+To demonestrate my DevOps and programming skills, you can visit my public repository from below:
 https://github.com/mehranzbh/Portfolio
 
 ### 2. Canadian Tire simulation project
