@@ -9,6 +9,14 @@ This Page belongs to **Mehran Zabihi's portfolio** created for demo purposes onl
 To demonestrate my DevOps and programming skills, you can visit my public repository from below:
 https://github.com/mehranzbh/Portfolio
 
+Codes/Scripts are related to different programming laguages/technologies like:
+- Python / OOP
+- SQL / NoSQL
+- Contaners (Docker & Kubernetes)
+- Terraform
+- Prometheus
+- Ansible
+
 There are also some mini projects, that I provided the links below:
 
 
