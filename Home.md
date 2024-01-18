@@ -10,14 +10,15 @@ To demonestrate my DevOps and programming skills, you can visit my public reposi
 https://github.com/mehranzbh/Portfolio
 
 Codes/Scripts are related to different programming laguages/technologies like:
-- Python / OOP
+- Python, JavaScript, OOP Python codes
 - SQL / NoSQL
 - Contaners (Docker & Kubernetes)
 - Terraform
 - Prometheus
 - Ansible
 
-There are also some mini projects, that I provided the links below:
+
+There are also some mini projects, that I provided the links below, which are more related to BA skills (Requirement Management, etc.) and Simulation skills:
 
 
 ## 1. Canadian Tire simulation project
