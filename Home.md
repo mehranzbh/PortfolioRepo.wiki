@@ -24,7 +24,7 @@ Codes/Scripts are related to different programming laguages/technologies:
 
 There are also some mini projects in this portfolio:
 - Data Migration Project - last update 2023
-- WeatherApp with UI (some Public APIs is used with the Qt library for designing the UI)
+- WeatherApp with UI (some Public APIs is used with the Qt library for designing the UI) - last update 2023
 - Canadian Tire Store Simulation - last update 2019
 - JIRA and Confluence Sample Project (contains JIRA project, advanced roadmaps, Confluence pages, requirmetns, etc) - last update 2019
 
