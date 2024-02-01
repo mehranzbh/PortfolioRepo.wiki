@@ -39,6 +39,21 @@ Python codes are provided in the link below:
 
 https://github.com/mehranzbh/Portfolio/tree/main/Data_Migration_Files
 
+------------------------------------------------
+
+## 1. WeatherApp with UI - last update 2023
+
+This app uses either an input from the user or uses the current location of the user to provide weather info. It has a UI (using Qt) which user can intract with UI and get info.
+
+![WeatherUI](https://github.com/mehranzbh/Portfolio/assets/66390104/1e45d5e3-dc6b-4560-9ee4-32cb95ae8388)
+
+The link to the project codes are:
+https://github.com/mehranzbh/Portfolio/tree/main/WeatherApp_with_UI%20(APIs)/myenv
+
+The APIs listed in the URL below:
+"https://api.open-meteo.com/v1/forecast"
+"https://get.geojs.io/v1/"
+"http://api.ipify.org"
 
 ------------------------------------------------
 
