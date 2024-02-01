@@ -1,28 +1,28 @@
 ## Functional Requirements:
 
 1. Files to be exported:
-	• export selected tables (actor, film, category) from the source Sakila database.
-	• The destination DB named : Sakila database
-	• No data loss or corruption
+	- export selected tables (actor, film, category) from the source Sakila database.
+	- The destination DB named : Sakila database
+	- No data loss or corruption
 	
 2. Data Manipulation:
-	• Before migration, some manipulations in the actor table is needed:
+	- Before migration, some manipulations in the actor table is needed:
 		○ Add a new emails column
 		○ Match the access-codes with actor-id and add access-id column to actor table
 		○ The procedure for data manipulation should scalable.
 	
 3. Data Transfer:
-	• securely transfer for exporting the selected tables (SQL dump files from the source VM to the destination VM) --> using scp
+	- securely transfer for exporting the selected tables (SQL dump files from the source VM to the destination VM) --> using scp
 	
 4. Schema Validation:
-	• The system must ensure the database schema in the destination database matches with source DB.
+	- The system must ensure the database schema in the destination database matches with source DB.
 	
 5. Process Visibility and error handling:
-	• Solution can handle errors during the export, transfer, and import processes, 
-	• logging any issues related to migration process and resources.
+	- Solution can handle errors during the export, transfer, and import processes, 
+	- logging any issues related to migration process and resources.
 	
 6. Database Connectivity:
-	• Connect to both the source and destination databases using provided user credentials.
+	- Connect to both the source and destination databases using provided user credentials.
 		
 	
 ## Non-Functional Requirements
