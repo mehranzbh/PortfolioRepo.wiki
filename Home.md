@@ -36,9 +36,9 @@ More details about these projects are provided below:
 ## 1. Data Migration Project - last update 2023
 
 The project is about migrating a database from VM_source to VM_destination. Some data manipulation is also involved. The diagram below shows a high-level approach of the migration process.
-
-![drawio_drawing_XML (5)](https://github.com/mehranzbh/Portfolio/assets/66390104/45db9cc6-a590-4b2b-a370-0095da9b7ccc)
-
+<br>
+![drawio_drawing_XML (6)](https://github.com/mehranzbh/Portfolio/assets/66390104/37cc86aa-9530-43a8-a569-6df1d9e73968)
+<br>
 Python codes are provided in the link below:
 
 https://github.com/mehranzbh/Portfolio/tree/main/Data_Migration_Files
