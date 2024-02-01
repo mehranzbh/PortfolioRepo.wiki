@@ -34,7 +34,6 @@ There are also some mini projects in this portfolio:
 More details about these projects are provided below:  
 <br>
 
-
 ## 1. Data Migration Project - last update 2023
 
 The project is about migrating a database from VM_source to VM_destination. Some data manipulation is also involved. The diagram below shows a high-level approach of the migration process.
@@ -44,7 +43,9 @@ The project is about migrating a database from VM_source to VM_destination. Some
 Python codes are provided in the link below:
 
 https://github.com/mehranzbh/Portfolio/tree/main/Data_Migration_Files
+
 <br>
+
 ------------------------------------------------
 
 ## 2. WeatherApp with UI - last update 2023
@@ -60,6 +61,7 @@ The APIs listed in the URL below:
 "https://api.open-meteo.com/v1/forecast"
 "https://get.geojs.io/v1/"
 "http://api.ipify.org"
+
 <br>
 
 ------------------------------------------------
