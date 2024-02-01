@@ -29,25 +29,26 @@
 
 
 1. Performance:
-	• Migration process must be completed within an acceptable time frame to minimize down time.
-	• not exceeding 30 minutes for the entire operation 
-		○ assuming standard network conditions and hardware capabilities.
+	- Migration process must be completed within an acceptable time frame to minimize down time.
+	- not exceeding 30 minutes for the entire operation 
+		 assuming standard network conditions and hardware capabilities.
 	
 2. Security:
-	• Data in transit between the source and destination VMs must be encrypted.
-	• Only authorized users can perform the migration.
+	- Data in transit between the source and destination VMs must be encrypted.
+	- Only authorized users can perform the migration.
 
 3. Scalability:
-	• Migration approach should be scalable to accommodate larger datasets without significant increases in migration time.
+	- Migration approach should be scalable to accommodate larger datasets without significant increases in migration time.
 
 4. Usability:
-	• Migration process should be executable with minimal steps.
-	• Can easily executed by an administrator.
+	- Migration process should be executable with minimal steps.
+	- Can easily executed by an administrator.
 
 5. Reliability:
-	• Ensure high success rate for migrations, 
-	• Mechanisms to verify data integrity after migration is desirable.
+	- Ensure high success rate for migrations, 
+	- Mechanisms to verify data integrity after migration is desirable.
 
 6. Maintainability:
-	• Migration scripts and any associated documentation should be maintainable, 
-	• Clear comments and documentation should be provided for future modifications or troubleshooting.
+	- Migration scripts and any associated documentation should be maintainable, 
+	- Clear comments and documentation should be provided for future modifications or troubleshooting.
+
