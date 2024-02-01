@@ -62,8 +62,8 @@ The link to the project codes are:
 https://github.com/mehranzbh/Portfolio/tree/main/WeatherApp_with_UI%20(APIs)/myenv
 
 The APIs listed in the URL below:
-"https://api.open-meteo.com/v1/forecast"
-"https://get.geojs.io/v1/"
+"https://api.open-meteo.com/v1/forecast"  
+"https://get.geojs.io/v1/"  
 "http://api.ipify.org"
 
 <br>
