@@ -24,6 +24,7 @@ Codes/Scripts are related to different programming laguages/technologies:
 
 There are also some mini projects in this portfolio:
 - Data Migration Project - last update 2023
+- WeatherApp with UI (some Public APIs is used with the Qt library for designing the UI)
 - Canadian Tire Store Simulation - last update 2019
 - JIRA and Confluence Sample Project (contains JIRA project, advanced roadmaps, Confluence pages, requirmetns, etc) - last update 2019
 
@@ -41,7 +42,7 @@ https://github.com/mehranzbh/Portfolio/tree/main/Data_Migration_Files
 
 ------------------------------------------------
 
-## 1. WeatherApp with UI - last update 2023
+## 2. WeatherApp with UI - last update 2023
 
 This app uses either an input from the user or uses the current location of the user to provide weather info. It has a UI (using Qt) which user can intract with UI and get info.
 
@@ -57,7 +58,7 @@ The APIs listed in the URL below:
 
 ------------------------------------------------
 
-## 2. Canadian Tire simulation project - last update 2019
+## 3. Canadian Tire simulation project - last update 2019
 
 I explained the project in Canadian Tire in a video. The video's link is provided below.
 
@@ -66,7 +67,7 @@ I explained the project in Canadian Tire in a video. The video's link is provide
 
 ------------------------------------------------
 
-## 3. My sample project which is linked to My JIRA instance (including JIRA Software, Confluence, Advanced Roadmaps) - last update 2019
+## 4. My sample project which is linked to My JIRA instance (including JIRA Software, Confluence, Advanced Roadmaps) - last update 2019
 
 
 I applied the concepts related to the field in the project. A business problem has been defined and a solution with all related documents (business and data models, SQL codes, etc.) has been provided (all the documents, models and codes have been created by myself). After creating user stories, I've imported the user stories to JIRA and connected them to a confluence space. The pdf below is an export of project Confluence Space.
