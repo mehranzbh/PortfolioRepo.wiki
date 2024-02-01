@@ -68,6 +68,7 @@ In this project, the input is a problem definition and I proposed a solution and
 
 * Mock screen hand sketches and digital wireframes (using Figma) have been provided under the wireframes section.
 
+------------------------------------------------
 
 
 End of this page  ;)
