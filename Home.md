@@ -70,5 +70,5 @@ In this project, the input is a problem definition and I proposed a solution and
 
 
 
-I hope this wiki page provides enough information.
+End of this page  ;)
 
