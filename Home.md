@@ -29,7 +29,8 @@ There are also some mini projects in this portfolio:
 - JIRA and Confluence Sample Project (contains JIRA project, advanced roadmaps, Confluence pages, requirmetns, etc) - last update 2019
 
 <br>
-More details about these projects are provided below:  
+More details about these projects are provided below:
+<br>
 <br>
 
 ## 1. Data Migration Project - last update 2023
