@@ -45,6 +45,7 @@ The project is about migrating a database from VM_source to VM_destination. Some
 
 More details regarding this project are provided in the page below:
 https://github.com/mehranzbh/Portfolio/wiki/Data_Migration_details
+[Data_Migration Requirements](https://github.com/mehranzbh/Portfolio/wiki/Data_Migration-Requirements)  
 
 Python codes are provided in the link below:
 https://github.com/mehranzbh/Portfolio/tree/main/Data_Migration_Files
@@ -107,5 +108,5 @@ In this project, the input is a problem definition and I proposed a solution and
 
 <br>
 
-End of this page  ;)
+End of this page!
 
