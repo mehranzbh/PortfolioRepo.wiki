@@ -29,7 +29,7 @@ There are also some mini projects in this portfolio:
 - Canadian Tire Store Simulation - last update 2019
 - JIRA and Confluence Sample Project (contains JIRA project, advanced roadmaps, Confluence pages, requirmetns, etc) - last update 2019
 
-
+<br>
 More details about these projects are provided below:  
 <br>
 
