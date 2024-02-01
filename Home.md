@@ -51,6 +51,11 @@ https://github.com/mehranzbh/Portfolio/tree/main/Data_Migration_Files
 
 This app uses either an input from the user or uses the current location of the user to provide weather info. It has a UI (using Qt) which user can intract with UI and get info.
 
+For the current location, it gets the device IP and call to a geoapi to get the long and lat and provide this data to another API which provides weather forcast info.
+
+A sample output is provided in the image below. The UI looks like the below:
+
+
 ![Untitled Diagram](https://github.com/mehranzbh/Portfolio/assets/66390104/6c6fae54-a7e7-4948-ba3c-2d556cdacaec)
 
 The link to the project codes are:
