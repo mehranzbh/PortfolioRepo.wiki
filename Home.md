@@ -51,7 +51,7 @@ https://github.com/mehranzbh/Portfolio/tree/main/Data_Migration_Files
 
 This app uses either an input from the user or uses the current location of the user to provide weather info. It has a UI (using Qt) which user can intract with UI and get info.
 
-![WeatherUI](https://github.com/mehranzbh/Portfolio/assets/66390104/1e45d5e3-dc6b-4560-9ee4-32cb95ae8388)
+![Untitled Diagram](https://github.com/mehranzbh/Portfolio/assets/66390104/6c6fae54-a7e7-4948-ba3c-2d556cdacaec)
 
 The link to the project codes are:
 https://github.com/mehranzbh/Portfolio/tree/main/WeatherApp_with_UI%20(APIs)/myenv
