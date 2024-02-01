@@ -30,7 +30,7 @@ There are also some mini projects in this portfolio:
 
 
 More details about these projects are provided below:--  
---  
+
 
 ## 1. Data Migration Project - last update 2023
 
