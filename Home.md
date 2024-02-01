@@ -22,6 +22,7 @@ Codes/Scripts are related to different programming laguages/technologies:
 <br>
 
 ------------------------------------------------
+<br>
 
 There are also some mini projects in this portfolio:
 - Data Migration Project - last update 2023
@@ -43,7 +44,7 @@ The project is about migrating a database from VM_source to VM_destination. Some
 Python codes are provided in the link below:
 
 https://github.com/mehranzbh/Portfolio/tree/main/Data_Migration_Files
-
+<br>
 ------------------------------------------------
 
 ## 2. WeatherApp with UI - last update 2023
@@ -59,6 +60,7 @@ The APIs listed in the URL below:
 "https://api.open-meteo.com/v1/forecast"
 "https://get.geojs.io/v1/"
 "http://api.ipify.org"
+<br>
 
 ------------------------------------------------
 
@@ -68,6 +70,7 @@ I explained the project in Canadian Tire in a video. The video's link is provide
 
 [Canadian Tire Store Simulation](https://drive.google.com/file/d/1wVvTzAlNcXyfmBpar2g31lobg_ujGAYo/view?usp=sharing)
 
+<br>
 
 ------------------------------------------------
 
