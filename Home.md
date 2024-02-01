@@ -21,7 +21,6 @@ Codes/Scripts are related to different programming laguages/technologies:
 - SQL / NoSQL
 
 ------------------------------------------------
-<br>
 
 There are also some mini projects in this portfolio:
 - Data Migration Project - last update 2023
