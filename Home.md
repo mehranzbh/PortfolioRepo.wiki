@@ -19,6 +19,7 @@ Codes/Scripts are related to different programming laguages/technologies:
 - Prometheus
 - Ansible
 - SQL / NoSQL
+<br>
 
 ------------------------------------------------
 
@@ -30,7 +31,7 @@ There are also some mini projects in this portfolio:
 
 
 More details about these projects are provided below:  
- 
+<br>
 
 
 ## 1. Data Migration Project - last update 2023
