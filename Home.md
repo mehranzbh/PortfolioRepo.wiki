@@ -20,14 +20,23 @@ Codes/Scripts are related to different programming laguages/technologies like:
 
 There are also some mini projects, that I provided the links below, which are more related to BA skills (Requirement Management, etc.) and Simulation skills:
 
+## 1. Data Migration Project
 
-## 1. Canadian Tire simulation project
+The project is about migrating a database from VM_source to VM_destination. Some data manipulation is also involved. The diagram below shows a high-level approach of the migration process.
+
+![drawio_drawing_XML (5)](https://github.com/mehranzbh/Portfolio/assets/66390104/45db9cc6-a590-4b2b-a370-0095da9b7ccc)
+
+Python codes are provided in the link below:
+
+
+
+## 2. Canadian Tire simulation project
 
 I explained the project in Canadian Tire in a video. The video's link is provided below.
 
 [Canadian Tire Store Simulation](https://drive.google.com/file/d/1wVvTzAlNcXyfmBpar2g31lobg_ujGAYo/view?usp=sharing)
 
-## 2. My sample project which is linked to My JIRA instance (including JIRA Software, Confluence, Advanced Roadmaps)
+## 3. My sample project which is linked to My JIRA instance (including JIRA Software, Confluence, Advanced Roadmaps)
 
 
 I applied the concepts related to the field in the project. A business problem has been defined and a solution with all related documents (business and data models, SQL codes, etc.) has been provided (all the documents, models and codes have been created by myself). After creating user stories, I've imported the user stories to JIRA and connected them to a confluence space. The pdf below is an export of project Confluence Space.
