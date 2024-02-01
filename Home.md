@@ -19,7 +19,6 @@ Codes/Scripts are related to different programming laguages/technologies:
 - Prometheus
 - Ansible
 - SQL / NoSQL
-<br>
 
 ------------------------------------------------
 <br>
