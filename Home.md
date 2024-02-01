@@ -47,7 +47,7 @@ https://github.com/mehranzbh/Portfolio/tree/main/Data_Migration_Files
 <br>
 
 ------------------------------------------------
-
+<br>
 ## 2. WeatherApp with UI - last update 2023
 
 This app uses either an input from the user or uses the current location of the user to provide weather info. It has a UI (using Qt) which user can intract with UI and get info.
@@ -65,7 +65,7 @@ The APIs listed in the URL below:
 <br>
 
 ------------------------------------------------
-
+<br>
 ## 3. Canadian Tire simulation project - last update 2019
 
 I explained the project in Canadian Tire in a video. The video's link is provided below.
@@ -75,7 +75,7 @@ I explained the project in Canadian Tire in a video. The video's link is provide
 <br>
 
 ------------------------------------------------
-
+<br>
 ## 4. My sample project which is linked to My JIRA instance (including JIRA Software, Confluence, Advanced Roadmaps) - last update 2019
 
 
@@ -92,9 +92,8 @@ In this project, the input is a problem definition and I proposed a solution and
 * I created process model (BPMN), data model (ERD) and UML diagram as well as the SQL code for data structure, identifying object dependecies.
 
 * Mock screen hand sketches and digital wireframes (using Figma) have been provided under the wireframes section.
-
+<br>
 ------------------------------------------------
-
-
+<br>
 End of this page  ;)
 
