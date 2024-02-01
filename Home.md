@@ -44,8 +44,12 @@ The project is about migrating a database from VM_source to VM_destination. Some
 <br>
 
 More details regarding this project are provided in the page below:
+<br>
+
 https://github.com/mehranzbh/Portfolio/wiki/Data_Migration_details
+<br>
 [Data_Migration Requirements](https://github.com/mehranzbh/Portfolio/wiki/Data_Migration-Requirements)  
+<br>
 
 Python codes are provided in the link below:
 https://github.com/mehranzbh/Portfolio/tree/main/Data_Migration_Files
