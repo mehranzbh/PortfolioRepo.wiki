@@ -6,9 +6,9 @@ The project is about migrating a database from VM_source to VM_destination. Some
 
 <br>
 
-The VMs are:
-Source : Ubuntu Source
-Destination: Ubuntu APP
+The VMs are:  
+Source : Ubuntu Source  
+Destination: Ubuntu APP  
 
 ![image](https://github.com/mehranzbh/Portfolio/assets/66390104/bd968ad6-35bc-4fe7-9c34-8701439246e9)
 
