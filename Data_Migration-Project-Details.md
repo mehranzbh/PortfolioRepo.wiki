@@ -10,13 +10,15 @@ The VMs are:
 Source : Ubuntu Source
 Destination: Ubuntu APP
 
-[Data_Migration Requirements](https://github.com/mehranzbh/Portfolio/wiki/Data_Migration-Requirements)
+![image](https://github.com/mehranzbh/Portfolio/assets/66390104/bd968ad6-35bc-4fe7-9c34-8701439246e9)
+
 
 <br>
 
 In the page below, the migration requirments (funtional and non-funtional) are addressed:
 
-![image](https://github.com/mehranzbh/Portfolio/assets/66390104/bd968ad6-35bc-4fe7-9c34-8701439246e9)
+[Data_Migration Requirements](https://github.com/mehranzbh/Portfolio/wiki/Data_Migration-Requirements)
+
 
 The steps taken for this migration are provided below, as well as some considerations during the migration process:
 
