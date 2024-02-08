@@ -13,7 +13,7 @@ Codes/Scripts are related to different programming laguages/technologies:
 - Python
 - JavaScript
 - Data-Migration
-- Contaners (Docker & Kubernetes)
+- Containers (Docker & Kubernetes)
 - Jenkins
 - Terraform
 - Prometheus
