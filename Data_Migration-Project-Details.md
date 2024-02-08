@@ -21,7 +21,7 @@ In the page below, the migration requirments (funtional and non-funtional) are a
 
 <br>
 
-The steps taken for this migration are provided below, as well as some considerations during the migration process:
+The steps taken for this migration are listed, as well as some considerations during the migration process:
 
 ![image](https://github.com/mehranzbh/Portfolio/assets/66390104/34172690-cdca-4e85-b56e-cb9b9a7189d2)
 <br>
