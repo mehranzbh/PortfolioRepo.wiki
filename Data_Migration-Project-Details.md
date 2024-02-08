@@ -6,8 +6,9 @@ The project is about migrating a database from VM_source to VM_destination. Some
 
 <br>
 
-More details regarding this project are provided in the page below:
-It includes the requirements (funtional & non-funtional requirements), the high-level steps and some considerations.
+The VMs are:
+Source : Ubuntu Source
+Destination: Ubuntu APP
 
 [Data_Migration Requirements](https://github.com/mehranzbh/Portfolio/wiki/Data_Migration-Requirements)
 
