@@ -48,7 +48,7 @@ More details regarding this project are provided in the page below:
 
 https://github.com/mehranzbh/Portfolio/wiki/Data_Migration_details
 <br>
-[Data_Migration Requirements](https://github.com/mehranzbh/Portfolio/wiki/Data_Migration-Requirements)  
+[Data_Migration Requirements](https://github.com/mehranzbh/PortfolioRepo/wiki/Data_Migration-Project-Details)  
 <br>
 
 Python codes are provided in the link below:
